@@ -1,0 +1,76 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    max-width: 800px;
+    margin: 30px auto;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    padding: 32px 40px 40px 40px;
+}
+h2, h3 {
+    color: #2c3e50;
+}
+label {
+    font-weight: bold;
+    color: #34495e;
+}
+input[type="text"], input[type="number"], input[type="date"], input[type="password"], textarea, select {
+    width: 100%;
+    padding: 8px 10px;
+    margin: 6px 0 16px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 1em;
+}
+button, input[type="submit"] {
+    background: #3498db;
+    color: #fff;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 4px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+button:hover, input[type="submit"]:hover {
+    background: #217dbb;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+table th, table td {
+    border: 1px solid #e1e1e1;
+    padding: 10px;
+    text-align: left;
+}
+table th {
+    background: #f0f4f8;
+}
+a {
+    color: #3498db;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+.error {
+    color: #e74c3c;
+    margin-bottom: 10px;
+}
+.success {
+    color: #27ae60;
+    margin-bottom: 10px;
+}
+hr {
+    border: none;
+    border-top: 1px solid #e1e1e1;
+    margin: 24px 0;
+}
